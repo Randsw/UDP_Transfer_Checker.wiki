@@ -2,4 +2,4 @@
 
 Тут будут выкладыватся варианты дизайна
 
-![first_design](https://user-images.githubusercontent.com/31321370/80282203-d1f9df00-8718-11ea-816d-d66e18c435b4.png)
+![Screenshot from 2020-04-25 17-21-49](https://user-images.githubusercontent.com/31321370/80282279-4765af80-8719-11ea-865e-7db15d209d92.png)
